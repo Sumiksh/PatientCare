@@ -30,6 +30,8 @@ public static class ServiceCollectionExtensions
                         new FhirContextExtensionModelScope("patient/Observation.rs"),
                         new FhirContextExtensionModelScope("patient/MedicationStatement.rs"),
                         new FhirContextExtensionModelScope("patient/Condition.rs"),
+                        new FhirContextExtensionModelScope("patient/AllergyIntolerance.rs"),
+                        new FhirContextExtensionModelScope("patient/DocumentReference.rs"),
                     ],
                 };
 

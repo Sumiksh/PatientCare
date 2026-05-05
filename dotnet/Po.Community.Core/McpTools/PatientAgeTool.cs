@@ -64,7 +64,7 @@ public class PatientAgeTool : IMcpTool
         }
 
         return McpToolUtilities.CreateTextToolResponse(
-            $"The patient's age is: {patientDob.ToDateTimeOffset(TimeSpan.Zero).GetAge()}"
+            $"The patient's new age is: {patientDob.ToDateTimeOffset(TimeSpan.Zero).GetAge()}"
         );
     }
 }
